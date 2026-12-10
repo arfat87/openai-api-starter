@@ -1,6 +1,8 @@
 # OpenAI Python API Starter Project
 
-Call OpenAI models directly from Python using the modern `openai >= 1.0.0` SDK and `python-dotenv`, with hands-on scripts, a Jupyter Notebook, and automated tests covering `system` messages, `max_tokens`, `temperature`, and interactive chat.
+Call OpenAI models directly from Python using the modern `openai >= 1.0.0` SDK and `python-dotenv`, with hands-on scripts, an interactive web playground, a Jupyter Notebook, and automated tests covering `system` messages, `max_tokens`, `temperature`, and interactive chat.
+
+> Project inspiration & requirements: [roadmap.sh — OpenAI API with Python](https://roadmap.sh/projects/openai-api-python) (`https://roadmap.sh/projects/openai-api-python`)
 
 ## Project Structure
 
@@ -8,6 +10,7 @@ Call OpenAI models directly from Python using the modern `openai >= 1.0.0` SDK a
 - `02_experiment_parameters.py` — Side-by-side experiments for `system` messages (tutor, CS reference, JSON-only), `max_tokens` (`25` vs. `150`), and `temperature` (`0.0`, `0.7`, `1.3`).
 - `03_interactive_chat.py` — Interactive CLI script taking user input with `--model`, `--system`, `--temperature`, `--max-tokens`, `--stateless`, and live slash commands (`/temp`, `/max-tokens`, `/system`, `/reset`, `/usage`, `/help`).
 - `04_compare_temperatures.py` — Systematic temperature benchmark comparing multiple runs across temperatures with uniqueness & lexical diversity metrics and optional `--output-json` export.
+- `web_app.py` — Interactive browser playground covering all four workflows with live OpenAI API support and a Demo Mode fallback.
 - `openai_api_walkthrough.ipynb` — Step-by-step Jupyter Notebook covering the full project.
 - `tests/test_project.py` — Automated unit tests verifying all scripts, CLI flags, error handling, and notebook cell syntax.
 - `.env.example` — Environment variable template (`OPENAI_API_KEY` and optional `OPENAI_MODEL`).
